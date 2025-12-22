@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layora- Welcome to my Responsive Landing Page</title>
+  <meta name="description" content="Create stunning web experiences with Nexus. Our intuitive platform unleashes your creativity.">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="nav" id="navbar">
+    <nav class="nav-container">
+      <a href="#home" class="logo">
+        
+        <span class="logo-text">Layora</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#pricing" class="nav-link">Subscriptions</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <button class="nav-cta desktop-only">Get Started</button>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <svg class="menu-icon" id="menuIcon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+        <svg class="close-icon hidden" id="closeIcon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <ul class="mobile-nav-links">
+        <li><a href="#home" class="mobile-nav-link">Home</a></li>
+        <li><a href="#features" class="mobile-nav-link">Features</a></li>
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#pricing" class="mobile-nav-link">Pricing</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        <li><button class="nav-cta mobile-cta">Get Started</button></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-glow"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-content">
+        <h1 class="hero-title">
+          <span class="gradient-text">Turning ideas</span> into 
+          <span class="gradient-text"> responsive designs </span></h1>
+        <p class="hero-subtitle">Create stunning web experiences with our intuitive platform.</p>
+        <div class="hero-buttons">
+          <button class="btn btn-primary">
+            Get Started
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </button>
+          <button class="btn btn-outline">Learn More</button>
+        </div>
+      </div>
+      <div class="hero-fade"></div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+      <div class="container">
+        <h2 class="section-title">Why choose <span class="gradient-text">Layora</span></h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="5 2 18 12 5 22 9 12"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">High Performance</h3>
+            <p class="feature-description">Fast loading websites </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+               <polygon points="12 2 21 7 21 17 12 22 3 17 3 7"/>
+
+
+              </svg>
+            </div>
+            <h3 class="feature-title">Fundamentals</h3>
+            <p class="feature-description">Knwoledge in HTML, CSS, JavaScript.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="4 20 4 14 10 14 10 8 16 8 16 2 22 2 22 20"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Learning</h3>
+            <p class="feature-description">Hands on experience through real-world projects.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">About <span class="gradient-text">Layora</span></h2>
+        <p class="about-text">Layora is a modern responsive landing page focused on clean and clear design, smooth interactions, and user-friendly experience across all devices</p>
+        <div class="about-badges">
+          <div class="badge">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+            Clear deisgn
+          </div>
+          <div class="badge">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+            Smooth interactions
+          </div>
+          <div class="badge">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+            User-friendly
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+      <div class="container">
+        <h2 class="section-title">Premium <span class="gradient-text">Subscriptions</span></h2>
+        <p class="section-subtitle">Choose the plan that works for you</p>
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <h3 class="plan-name">Starter</h3>
+            <p class="plan-description">Perfect for getting started</p>
+            <p class="plan-price">Free of cost</p>
+            <ul class="plan-features">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> 1 Project</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Basic Support</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> 1GB Storage</li>
+            </ul>
+            <button class="btn btn-outline full-width">Get Started</button>
+          </div>
+          <div class="pricing-card popular">
+            <span class="popular-badge">Most Popular</span>
+            <h3 class="plan-name">Pro</h3>
+            <p class="plan-description">Best for professionals</p>
+            <p class="plan-price">₹999<span>/mo</span></p>
+            <ul class="plan-features">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Unlimited Projects</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Priority Support</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> 50GB Storage</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Custom Domain</li>
+            </ul>
+            <button class="btn btn-primary full-width">Get Started</button>
+          </div>
+          <div class="pricing-card">
+            <h3 class="plan-name">Ultimate</h3>
+            <p class="plan-description">Best for large teams</p>
+            <p class="plan-price">₹1999<span>/mo</span></p>
+            <ul class="plan-features">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Everything in Pro</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Dedicated Support</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Unlimited Storage</li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> SSO</li>
+            </ul>
+            <button class="btn btn-outline full-width">Get Started</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="contact-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+        </div>
+        <h2 class="section-title">Get in <span class="gradient-text">Touch</span></h2>
+        <p class="section-subtitle">Feel free to ask! We'd love to hear from you.</p>
+        <p class="section-subtitle">Email: Layora@gmail.com</p>
+        <form class="contact-form" id="contactForm">
+          <input type="email" placeholder="Your email" class="form-input" required>
+          <textarea placeholder="Your message" class="form-textarea" rows="3" required></textarea>
+          <button type="submit" class="btn btn-primary full-width">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-logo">
+        <span class="logo-text">Layora</span>
+      </div>
+      <p class="footer-text">© 2025 Layora. All rights reserved.</p>
+      <p class="footer-text">Made by<a href="https://www.linkedin.com/in/pradeepa2812/"> Pradeepa K R</a> 💜✨</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
