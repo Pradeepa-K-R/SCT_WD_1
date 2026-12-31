@@ -65,7 +65,8 @@ mobileNavLinks.forEach(link => {
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   anchor.addEventListener('click', function(e) {
     e.preventDefault();
-    const target = document.querySelector(this.getAttribute('href'));
+    const id = this.getAttribute('href').slice(1);
+    const target = document.getElementById(id);
     if (target) {
       target.scrollIntoView({
         behavior: 'smooth'
@@ -78,6 +79,20 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 const contactForm = document.getElementById('contactForm');
 contactForm.addEventListener('submit', (e) => {
   e.preventDefault();
-  alert('Message sent! (This is a demo)');
+  alert('Demo only: no message was sent.');
   contactForm.reset();
+});
+
+// Connect the demo calls to their relevant sections.
+document.querySelectorAll('.nav-cta, .hero-buttons .btn-primary, .pricing-card button').forEach(button => {
+  button.addEventListener('click', () => {
+    const target = button.closest('.pricing-card') ? 'contact' : 'pricing';
+    document.getElementById(target).scrollIntoView({ behavior: 'smooth' });
+    mobileMenu.classList.remove('open');
+    menuIcon.classList.remove('hidden');
+    closeIcon.classList.add('hidden');
+  });
+});
+document.querySelector('.hero-buttons .btn-outline').addEventListener('click', () => {
+  document.getElementById('features').scrollIntoView({ behavior: 'smooth' });
 });
